@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+body{margin:0;background:#101322;color:#faf8ff;font:17px/1.55 system-ui,sans-serif}
+header,main{width:min(1060px,92%);margin:auto}
+header,nav,.filters,.address,header strong{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;padding:22px 0;border-bottom:1px solid #37394c}
+header strong{font-size:23px}
+i{width:31px;height:20px;border:3px solid #d5fa80;border-radius:100%;transform:rotate(-30deg)}
+i:before{content:"";display:block;width:20px;height:20px;background:#d5fa80;border-radius:100%;margin:-3px auto}
+a{color:#d5fa80;text-underline-offset:4px}
+nav a,.card{text-decoration:none;color:inherit}
+nav .active,small,.address b{color:#d5fa80}
+nav .active{border-bottom:2px solid}
+main{padding-bottom:60px}
+.address,aside{background:#1b2034;border-radius:14px;padding:14px 20px;margin:24px 0;overflow-wrap:anywhere}
+.address b,small{font:600 13px monospace;text-transform:uppercase;letter-spacing:1.5px}
+.address b{border-right:1px solid #515771;padding-right:14px}
+h1,h2,p{margin:6px 0}
+h1{font-size:clamp(34px,6vw,66px);line-height:1.1;letter-spacing:-.04em}
+p,.card code{color:#bdc4da}
+.filters{flex-wrap:wrap;margin:24px 0;gap:8px}
+button{color:#101322;background:#d5fa80;border:1px solid transparent;border-radius:30px;font:inherit;font-size:15px;padding:9px 16px;cursor:pointer}
+button[aria-pressed=false]{background:transparent;color:inherit;border-color:#535875}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.card,article{display:flex;align-items:center;border-radius:22px;background:linear-gradient(125deg,#2c3154,#191d32);border:1px solid #383e60;padding:12px;gap:10px}
+.card:hover,button:hover{border-color:white}
+img{width:44%;max-width:380px}
+article{margin-top:22px;padding:28px}
+article p{margin:20px 0}
+.card code{font-size:14px}
+@media(max-width:600px){article{flex-direction:column}article img{width:85%}nav{font-size:14px}header strong{font-size:18px}.card{padding:5px;gap:0}button{padding:8px 10px;font-size:13px}}
